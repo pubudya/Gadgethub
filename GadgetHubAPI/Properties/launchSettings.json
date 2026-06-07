@@ -1,0 +1,16 @@
+{
+  "profiles": {
+    "GadgetHubAPI": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "launchUrl": "api/health",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:57874;http://localhost:57875",
+      "dotnetRunMessages": true
+    }
+  }
+}
+
+

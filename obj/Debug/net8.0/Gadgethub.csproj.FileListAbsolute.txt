@@ -1,0 +1,4 @@
+C:\Users\user\Desktop\Gadgethub\obj\Debug\net8.0\Gadgethub.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Gadgethub\obj\Debug\net8.0\Gadgethub.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Gadgethub\obj\Debug\net8.0\Gadgethub.AssemblyInfo.cs
+C:\Users\user\Desktop\Gadgethub\obj\Debug\net8.0\Gadgethub.csproj.CoreCompileInputs.cache

@@ -1,0 +1,27 @@
+<Project>
+  <PropertyGroup>
+    <!-- Common build properties -->
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningsAsErrors />
+    <WarningsNotAsErrors />
+    
+    <!-- Common package versions -->
+    <NewtonsoftJsonVersion>13.0.3</NewtonsoftJsonVersion>
+    <MicrosoftDataSqlClientVersion>5.1.5</MicrosoftDataSqlClientVersion>
+    
+    <!-- Common assembly info -->
+    <Company>GadgetHub</Company>
+    <Product>GadgetHub E-Commerce Platform</Product>
+    <Copyright>Copyright © GadgetHub 2024</Copyright>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+  </PropertyGroup>
+  
+  <!-- Common package references -->
+  <ItemGroup>
+    <PackageReference Update="Newtonsoft.Json" Version="$(NewtonsoftJsonVersion)" />
+    <PackageReference Update="Microsoft.Data.SqlClient" Version="$(MicrosoftDataSqlClientVersion)" />
+  </ItemGroup>
+</Project>

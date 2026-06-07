@@ -1,0 +1,63 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <!-- Exclude GadgethubClient project files from compilation -->
+  <ItemGroup>
+    <Compile Remove="GadgethubClient\**\*.cs" />
+    <Content Remove="GadgethubClient\**\*" />
+  </ItemGroup>
+
+  <!-- Database Scripts and Fixes -->
+  <ItemGroup>
+    <Content Include="Database\verify_quotation_tables.sql" />
+    <Content Include="Database\test-cart-data.sql" />
+    <Content Include="Database\Create_Quotation_Procedure.sql" />
+    <Content Include="Database\Fix_Quotations_DistributorId.sql" />
+    <Content Include="Database\Fix_DistributorId_Column.sql" />
+    <Content Include="Database\fix_quotation_table.sql" />
+    <Content Include="Database\GadgetHub_Database.sql" />
+    <Content Include="Database\Insert_Sample_Products.sql" />
+    <Content Include="Database\Update_Products_With_Images.sql" />
+    <Content Include="Database\Add_Product_Columns.sql" />
+    <Content Include="Database\Fix_Products_Table.sql" />
+    <Content Include="Database\update-quotation-procedure.ps1" />
+  </ItemGroup>
+
+  <!-- PowerShell Scripts -->
+  <ItemGroup>
+    <Content Include="fix-quotation-issue.ps1" />
+    <Content Include="test-cart-data.sql" />
+    <Content Include="test-quotation-fix.ps1" />
+    <Content Include="test-quotation-creation.ps1" />
+    <Content Include="test-db-connection.ps1" />
+    <Content Include="test-api.ps1" />
+    <Content Include="start_gadgethub.ps1" />
+    <Content Include="start_servers.ps1" />
+  </ItemGroup>
+
+  <!-- Documentation and Setup Files -->
+  <ItemGroup>
+    <Content Include="README.md" />
+    <Content Include="SETUP_COMPLETE.md" />
+    <Content Include="SYSTEM_READY.md" />
+    <Content Include="PROJECT_STRUCTURE.md" />
+    <Content Include="PROJECT_FILES_UPDATED.md" />
+    <Content Include="DATABASE_SETUP.md" />
+    <Content Include="CART_FUNCTIONALITY_GUIDE.md" />
+    <Content Include="PRODUCTS_WITH_IMAGES_README.md" />
+    <Content Include="test_products.html" />
+  </ItemGroup>
+
+  <!-- Solution Files -->
+  <ItemGroup>
+    <Content Include="Gadgethub.sln" />
+    <Content Include="Gadgethub.slnLaunch.user" />
+  </ItemGroup>
+
+</Project>

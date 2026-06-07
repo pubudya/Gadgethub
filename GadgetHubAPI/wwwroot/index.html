@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GadgetHub API</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        .header {
+            background-color: #333;
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 1.5rem;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        .nav-links a:hover {
+            background-color: #555;
+        }
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .endpoints {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .endpoint-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .endpoint-card h3 {
+            color: #333;
+            margin-top: 0;
+        }
+        .endpoint-card a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        .endpoint-card a:hover {
+            text-decoration: underline;
+        }
+        .status {
+            display: inline-block;
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        .status.online {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        .status.offline {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>GadgetHub API</h1>
+        <nav class="nav-links">
+            <a href="/api/health">Health Check</a>
+            <a href="/test.html">Test Page</a>
+            <a href="/api">API Endpoints</a>
+        </nav>
+    </div>
+
+    <div class="hero">
+        <h2>Welcome to GadgetHub API</h2>
+        <p>A powerful REST API for managing gadgets, customers, and distributors</p>
+        <div id="apiStatus" class="status">Checking...</div>
+    </div>
+
+    <div class="container">
+        <h2>Available Endpoints</h2>
+        <div class="endpoints">
+            <div class="endpoint-card">
+                <h3>Health Check</h3>
+                <p>Check the API status and database connection</p>
+                <a href="/api/health" target="_blank">/api/health</a>
+            </div>
+            <div class="endpoint-card">
+                <h3>Authentication</h3>
+                <p>Customer and distributor login endpoints</p>
+                <a href="/api/auth" target="_blank">/api/auth</a>
+            </div>
+            <div class="endpoint-card">
+                <h3>Customers</h3>
+                <p>Customer management and operations</p>
+                <a href="/api/customer" target="_blank">/api/customer</a>
+            </div>
+            <div class="endpoint-card">
+                <h3>Products</h3>
+                <p>Product catalog and management</p>
+                <a href="/api/product" target="_blank">/api/product</a>
+            </div>
+            <div class="endpoint-card">
+                <h3>Cart</h3>
+                <p>Shopping cart operations</p>
+                <a href="/api/cart" target="_blank">/api/cart</a>
+            </div>
+            <div class="endpoint-card">
+                <h3>Orders</h3>
+                <p>Order management and tracking</p>
+                <a href="/api/order" target="_blank">/api/order</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Check API status
+        async function checkApiStatus() {
+            const statusDiv = document.getElementById('apiStatus');
+            try {
+                const response = await fetch('/api/health');
+                if (response.ok) {
+                    const data = await response.json();
+                    statusDiv.textContent = 'API Online';
+                    statusDiv.className = 'status online';
+                } else {
+                    statusDiv.textContent = 'API Offline';
+                    statusDiv.className = 'status offline';
+                }
+            } catch (error) {
+                statusDiv.textContent = 'API Offline';
+                statusDiv.className = 'status offline';
+            }
+        }
+
+        // Check status on page load
+        checkApiStatus();
+    </script>
+</body>
+</html> 

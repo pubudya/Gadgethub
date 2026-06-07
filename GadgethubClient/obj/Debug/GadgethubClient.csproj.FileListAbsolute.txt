@@ -1,0 +1,9 @@
+C:\Users\user\Desktop\Gadgethub\GadgethubClient\bin\GadgethubClient.dll.config
+C:\Users\user\Desktop\Gadgethub\GadgethubClient\bin\GadgethubClient.dll
+C:\Users\user\Desktop\Gadgethub\GadgethubClient\bin\GadgethubClient.pdb
+C:\Users\user\Desktop\Gadgethub\GadgethubClient\obj\Debug\GadgethubClient.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Gadgethub\GadgethubClient\obj\Debug\GadgethubClient.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Gadgethub\GadgethubClient\obj\Debug\Gadgethu.42BF4EDC.Up2Date
+C:\Users\user\Desktop\Gadgethub\GadgethubClient\obj\Debug\GadgethubClient.dll
+C:\Users\user\Desktop\Gadgethub\GadgethubClient\obj\Debug\GadgethubClient.pdb
+C:\Users\user\Desktop\Gadgethub\GadgethubClient\bin\Newtonsoft.Json.dll
